@@ -100,7 +100,7 @@ export const socialProfiles = [
     id: 'leetcode',
     name: 'LeetCode',
     handle: 'vcOHhUbeu',
-    url: 'https://leetcode.com/u/vcOHhUbeu/',
+    url: 'https://leetcode.com/u/vcOHhUbeu4/',
     description:
       'Consistently practicing Data Structures and Algorithms and improving problem-solving skills through coding challenges.',
     accent: 'from-amber-400 to-orange-500',
