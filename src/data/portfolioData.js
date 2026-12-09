@@ -99,7 +99,7 @@ export const socialProfiles = [
   {
     id: 'leetcode',
     name: 'LeetCode',
-    handle: 'vcOHhUbeu',
+    handle: 'vcOHhUbeu4',
     url: 'https://leetcode.com/u/vcOHhUbeu4/',
     description:
       'Consistently practicing Data Structures and Algorithms and improving problem-solving skills through coding challenges.',
@@ -220,7 +220,7 @@ export const problemSolvingData = {
   problemsSolved: '200+',
   platform: 'LeetCode',
   primaryLanguage: 'Java',
-  profileUrl: 'https://leetcode.com/u/vcOHhUbeu/',
+  profileUrl: 'https://leetcode.com/u/vcOHhUbeu4/',
   highlights: [
     'Regular coding practice with focus on consistency and clean logic',
     'Focus on writing time- and space-optimized solutions',
@@ -322,7 +322,7 @@ export const achievementsData = [
     description:
       'Consistently solving algorithmic challenges on LeetCode across core data structures to strengthen problem-solving speed and code efficiency.',
     isPlaceholder: false,
-    linkUrl: 'https://leetcode.com/u/vcOHhUbeu/',
+    linkUrl: 'https://leetcode.com/u/vcOHhUbeu4/',
     linkLabel: 'View LeetCode Profile',
   },
   {
