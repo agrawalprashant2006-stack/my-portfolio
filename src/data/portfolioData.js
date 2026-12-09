@@ -302,16 +302,66 @@ export const projectsData = [
 
 export const achievementsData = [
   {
-    id: 'nptel',
+    id: 'aws-cloud-foundations',
     type: 'certification',
-    badge: 'Placeholder',
-    title: 'NPTEL Certification',
-    subtitle: 'Certificate details & image to be added',
+    badge: 'AWS Academy · 20 hrs',
+    title: 'AWS Academy Graduate – Cloud Foundations',
+    subtitle: 'Amazon Web Services · Issued Oct 21, 2026',
     description:
-      'Reserved card for NPTEL course certification. Course title, issuing details, completion date, and certificate preview can be added here.',
-    isPlaceholder: true,
-    // To update later: replace placeholder values and set certificateUrl / imageUrl
-    certificateUrl: null,
+      'Earned the AWS Academy Cloud Foundations Training Badge upon completing 20 hours of foundational cloud computing, core AWS services, security, and architecture training.',
+    isPlaceholder: false,
+    certificateUrl: '/certificates/aws-cloud-foundations.pdf',
+    certificateType: 'pdf',
+    linkUrl: 'https://www.credly.com/go/8w2Cq5jh',
+    linkLabel: 'Verify on Credly',
+  },
+  {
+    id: 'nptel-ethics',
+    type: 'certification',
+    badge: 'NPTEL Elite · 87%',
+    title: 'Ethics in Engineering Practice',
+    subtitle: 'NPTEL · IIT Kharagpur (Aug–Oct 2026)',
+    description:
+      'Completed the 8-week NPTEL online certification course (funded by MoE, Govt. of India) with an Elite Silver-tier consolidated score of 87% (25/25 assignments, 61.5/75 exam).',
+    isPlaceholder: false,
+    certificateUrl: '/certificates/nptel-ethics-in-engineering-practice.pdf',
+    certificateType: 'pdf',
+  },
+  {
+    id: 'docker-kubernetes',
+    type: 'certification',
+    badge: 'Certificate of Excellence',
+    title: 'Introduction to Docker and Kubernetes',
+    subtitle: 'thingQbator · Nasscom Foundation & Zikshaa',
+    description:
+      'Awarded Certificate of Excellence for completing the Introduction to Docker and Kubernetes course as part of the thingQbator program (Cisco CSR initiative).',
+    isPlaceholder: false,
+    certificateUrl: '/certificates/thingqbator-docker-kubernetes.pdf',
+    certificateType: 'pdf',
+  },
+  {
+    id: 'gdg-openx',
+    type: 'certification',
+    badge: 'Participation',
+    title: 'OpenX – Open Source Event',
+    subtitle: 'Google Developer Groups On Campus · GLA University',
+    description:
+      'Certificate of Participation for actively participating in OpenX, an event by GDG On Campus GLA University focused on open source, collaboration, and tech community building.',
+    isPlaceholder: false,
+    certificateUrl: '/certificates/gdg-openx-participation.pdf',
+    certificateType: 'pdf',
+  },
+  {
+    id: 'gemini-quizwar-2026',
+    type: 'certification',
+    badge: 'Participation · 2026',
+    title: 'Gemini Quizwar 2026',
+    subtitle: 'Devengers · Unstop (GLA University)',
+    description:
+      'Certificate of Participation for competing in Gemini Quizwar 2026 organised by Devengers on Unstop, representing GLA University (GLAU), Uttar Pradesh.',
+    isPlaceholder: false,
+    certificateUrl: '/certificates/gemini-quizwar-2026.jpg',
+    certificateType: 'image',
   },
   {
     id: 'leetcode-200',
